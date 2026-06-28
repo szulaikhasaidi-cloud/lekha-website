@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata | Siti Zulaikha</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">SZS</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html" class="active">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- TITLE -->
+<section class="about">
+    <h2>Biodata</h2>
+    <p>
+        This page contains personal information about <b>Me <3 </b>.
+    </p>
+</section>
+
+<!-- PERSONAL INFO -->
+<section class="facts">
+
+    <h2>Personal Information</h2>
+
+    <table>
+
+        <tr>
+            <th>Name</th>
+            <td>Siti Zulaikha Binti Saidi</td>
+        </tr>
+
+        <tr>
+            <th>Age</th>
+            <td>21 <sup>years old</sup></td>
+        </tr>
+
+        <tr>
+            <th>Birthday</th>
+            <td>10 <sup>th</sup> May 2005</td>
+        </tr>
+
+        <tr>
+            <th>Programme</th>
+            <td>Diploma in Information Management</td>
+        </tr>
+
+        <tr>
+            <th>Campus</th>
+            <td>UiTM Rembau</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ABOUT ME -->
+<section class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am <b>Siti Zulaikha Binti Saidi</b>, a student from
+        <i>Universiti Teknologi MARA (UiTM)</i> pursuing a Diploma in Information Management.
+        I have strong interest in <u>web development</u>, <u>design</u>, and <u>game development</u>.
+        My dream is to become a <b>Game Developer</b> in the future.
+    </p>
+
+</section>
+
+<!-- SKILLS LIST -->
+<section class="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">C++</div>
+        <div class="card">Canva</div>
+        <div class="card">Microsoft Office</div>
+
+    </div>
+
+</section>
+
+<!-- HOBBIES -->
+<section class="skills">
+
+    <h2>Hobbies</h2>
+
+    <div class="skill-container">
+
+        <!-- BOOK -->
+        <a href="https://www.novelupdates.com/series/omniscient-readers-viewpoint/" target="_blank" class="card hobby-card">
+            <h3>📚 Reading</h3>
+            <p>Click to see my favorite books</p>
+        </a>
+
+        <!-- MUSIC -->
+        <a href="https://youtu.be/9wiEM0s4aCQ?si=qF3AkaF7YlImbBHJ" target="_blank" class="card hobby-card">
+            <h3>🎵 Music</h3>
+            <p>Click to listen to my favorite songs</p>
+        </a>
+
+        <!-- ROBLOX -->
+        <a href="https://www.roblox.com/share?code=fa794ba6e9d0ee4d8f14871131c66e10&type=Profile&source=ProfileShare&stamp=1782630890234" target="_blank" class="card hobby-card">
+            <h3>🎮 Gaming</h3>
+            <p>Visit my Roblox profile</p>
+        </a>
+
+    </div>
+
+</section>
+
+<section class="nav-buttons">
+    <button class="nav-btn" onclick="goNext()">Next →</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Designed by Siti Zulaikha Binti Saidi</p>
+    <p>© 2026 UiTM Rembau</p>
+</footer>
+<script>
+function goNext() {
+    const pages = [
+        "index.html",
+        "biodata.html",
+        "education.html",
+        "experience.html",
+        "family.html",
+        "gallery.html",
+        "contact.html"
+    ];
+
+    const currentPage = window.location.pathname.split("/").pop();
+    const currentIndex = pages.indexOf(currentPage);
+
+    if (currentIndex !== -1 && currentIndex < pages.length - 1) {
+        window.location.href = pages[currentIndex + 1];
+    } else {
+        alert("This is the last page 😊");
+    }
+}
+</script>
+
+</body>
+</html>

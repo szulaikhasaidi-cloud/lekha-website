@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Siti Zulaikha</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">SZS</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html" class="active">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO TITLE -->
+<section class="about">
+    <h2>Experience</h2>
+    <p>My practical experience and involvement during studies and training.</p>
+</section>
+
+<!-- INTERNSHIP SECTION -->
+<section class="skills">
+    <h2>Internship Experience</h2>
+
+    <div class="skill-container">
+
+        <div class="card">
+            <h3>Internship</h3>
+            <p><b>Pejabat Pendidikan Daerah Hulu Selangor</b></p>
+            <p>Duration: 6 Weeks (2025)</p>
+        </div>
+
+        <div class="card">
+            <h3>Department Exposure</h3>
+            <p>School Management Sector</p>
+        </div>
+
+        <div class="card">
+            <h3>Skills Gained</h3>
+            <p>Filing system, document handling, communication, office workflow</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESPONSIBILITIES -->
+<section class="skills">
+
+    <h2>Responsibilities</h2>
+
+    <div class="skill-container">
+
+        <div class="card">
+            <p>Assisted in document filing and organisation of records</p>
+        </div>
+
+        <div class="card">
+            <p>Supported administrative tasks and office operations</p>
+        </div>
+
+        <div class="card">
+            <p>Performed basic data entry and documentation</p>
+        </div>
+
+        <div class="card">
+            <p>Helped improve communication flow between departments</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS DEVELOPED -->
+<section class="skills">
+
+    <h2>Skills Developed</h2>
+
+    <div class="skill-container">
+
+        <div class="card">
+            <p>Time management</p>
+        </div>
+
+        <div class="card">
+            <p>Teamwork & collaboration</p>
+        </div>
+
+        <div class="card">
+            <p>Communication skills</p>
+        </div>
+
+        <div class="card">
+            <p>Basic office administration</p>
+        </div>
+
+        <div class="card">
+            <p>Problem-solving in real tasks</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SUMMARY TABLE -->
+<section class="facts">
+
+    <h2>Summary</h2>
+
+    <table>
+        <tr>
+            <th>Field</th>
+            <th>Details</th>
+        </tr>
+
+        <tr>
+            <td>Organisation</td>
+            <td>Pejabat Pendidikan Daerah Hulu Selangor</td>
+        </tr>
+
+        <tr>
+            <td>Type</td>
+            <td>Internship</td>
+        </tr>
+
+        <tr>
+            <td>Sector</td>
+            <td>School Management</td>
+        </tr>
+
+    </table>
+
+</section>
+
+
+
+<section class="nav-buttons">
+    <button class="nav-btn" onclick="goNext()">Next →</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Designed & Developed by Siti Zulaikha Binti Saidi</p>
+    <p>© 2026 Universiti Teknologi MARA (UiTM) Rembau</p>
+</footer>
+
+<script>
+function goNext() {
+    const pages = [
+        "index.html",
+        "biodata.html",
+        "education.html",
+        "experience.html",
+        "family.html",
+        "gallery.html",
+        "contact.html"
+    ];
+
+    const currentPage = window.location.pathname.split("/").pop();
+    const currentIndex = pages.indexOf(currentPage);
+
+    if (currentIndex !== -1 && currentIndex < pages.length - 1) {
+        window.location.href = pages[currentIndex + 1];
+    } else {
+        alert("This is the last page 😊");
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Family | Siti Zulaikha</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">SZS</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html" class="active">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- TITLE -->
+<section class="about">
+    <h2>My Family <3</h2>
+  
+</section>
+
+<!-- FAMILY IMAGE -->
+<section class="family-image">
+
+    <img src="photo_2025-04-01_19-45-29.jpg" alt="My Family" class="family-pic">
+
+</section>
+
+
+<!-- FAMILY VALUES -->
+<section class="skills">
+
+    <h2>Family Values</h2>
+
+    <div class="skill-container">
+
+        <div class="card">
+            <p>Respect for each other</p>
+        </div>
+
+        <div class="card">
+            <p>Strong communication</p>
+        </div>
+
+        <div class="card">
+            <p>Support during challenges</p>
+        </div>
+
+        <div class="card">
+            <p>Love and unity</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="nav-buttons">
+    <button class="nav-btn" onclick="goNext()">Next →</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Designed by Siti Zulaikha Binti Saidi</p>
+    <p>© 2026 UiTM Rembau</p>
+</footer>
+
+<script>
+function goNext() {
+    const pages = [
+        "index.html",
+        "biodata.html",
+        "education.html",
+        "experience.html",
+        "family.html",
+        "gallery.html",
+        "contact.html"
+    ];
+
+    const currentPage = window.location.pathname.split("/").pop();
+    const currentIndex = pages.indexOf(currentPage);
+
+    if (currentIndex !== -1 && currentIndex < pages.length - 1) {
+        window.location.href = pages[currentIndex + 1];
+    } else {
+        alert("This is the last page 😊");
+    }
+}
+</script>
+
+</body>
+</html>
